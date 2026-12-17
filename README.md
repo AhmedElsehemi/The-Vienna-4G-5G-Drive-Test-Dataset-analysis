@@ -2,7 +2,7 @@
 
 A Python-based analysis pipeline and interactive Streamlit dashboard for exploring LTE (4G) and 5G measurements collected across Vienna, Austria. The project uses the **Vienna 4G/5G Drive-Test Dataset** published on Zenodo.
 
-The main application is `Vienna_LTE_5G_Combined.py`. It processes the source CSV and raster files, enriches measurements with inferred cell-site and environmental information, exports static charts and summary files to the local device, and launches an interactive dashboard.
+The main application is `Vienna_LTE_5G_FinalVersion.py`. It processes the source CSV and raster files, enriches measurements with inferred cell-site and environmental information, exports static charts and summary files to the local device, and launches an interactive dashboard.
 
 ## Dataset
 
@@ -65,7 +65,7 @@ A simple arrangement is:
 
 ```text
 project-folder/
-├── Vienna_LTE_5G_Combined.py
+├── Vienna_LTE_5G_FinalVersion.py
 ├── cell_info_final_lte.csv
 ├── cell_info_final_5g.csv
 ├── phone_data_lte.csv
@@ -148,12 +148,12 @@ Install the dependencies using the command in the Requirements section.
 
 ### 3. Run from PyCharm or a terminal
 
-From PyCharm, open `Vienna_LTE_5G_Combined.py` and run it using the configured Python interpreter.
+From PyCharm, open `Vienna_LTE_5G_FinalVersion.py` and run it using the configured Python interpreter.
 
 Alternatively, from the project directory:
 
 ```bash
-python Vienna_LTE_5G_Combined.py
+python Vienna_LTE_5G_FinalVersion.py
 ```
 
 On the first run, the script processes the input files, creates the `out` directory, exports charts and briefing files, and starts the Streamlit dashboard. Streamlit will normally display a local URL in the terminal; open that URL in a browser if it does not open automatically.
@@ -166,7 +166,7 @@ The script stores processed Parquet files in `out/` and reuses them on later run
 REPROCESS = True
 ```
 
-near the top of `Vienna_LTE_5G_Combined.py`, run the application, and then set it back to `False` if you want to reuse the generated Parquet files on subsequent runs.
+near the top of `Vienna_LTE_5G_FinalVersion.py`, run the application, and then set it back to `False` if you want to reuse the generated Parquet files on subsequent runs.
 
 ## Dashboard features
 
@@ -228,7 +228,7 @@ Results should be interpreted in the context of the dataset's collection methodo
 
 **`<filename>.csv not found under ...`**
 
-- Confirm that the file exists beneath the folder containing `Vienna_LTE_5G_Combined.py`.
+- Confirm that the file exists beneath the folder containing `Vienna_LTE_5G_FinalVersion.py`.
 - Check spelling and capitalization.
 - Check that the archive has been extracted and that the file has not been renamed.
 
